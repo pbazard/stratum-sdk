@@ -1,8 +1,19 @@
+<div align="center">
+
 # stratum-sdk
 
-Python SDK for **Stratum** — a quantitative data lake with cryptographic provenance.
+[![CI](https://github.com/pbazard/stratum-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/pbazard/stratum-sdk/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/stratum-sdk)](https://pypi.org/project/stratum-sdk/)
+[![Python](https://img.shields.io/pypi/pyversions/stratum-sdk)](https://pypi.org/project/stratum-sdk/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**Python SDK for Stratum — a quantitative data lake with cryptographic provenance.**
 
 Access pre-computed macro signals and clean normalized datasets directly from your notebook.
+
+</div>
+
+---
 
 ## Install
 
